@@ -3,14 +3,21 @@
 
 
 # Version - 1:
-Via een GET-request met de 'requests' bibliotheek een aanvraag doe om antwoord te krijgen van een externe API (/api.github.com).
+Making a request using the 'requests' library—specifically a GET request—to receive a response from an external API (/api.github.com).
 --> Response [200]
 
 
 
 # Version - 2
-Het omzetten van een JSON-response naar een leesbare Python-dictionary,
-en een specifieke value probeer te verkrijgen door de key te benoemen; key = 'current_user_url', value = (https://api.github.com/user)
+Converting a JSON response into a readable Python dictionary,
+and attempting to retrieve a specific value by specifying the key; key = 'current_user_url', value = (https://api.github.com/user)
 
 
 
+# Version - 3
+Retrieving additional information via parameters in the request (GET requests) in order to search for repositories using the search term "javascript".
+
+
+
+# Version - 4
+Retrieving 1 specific value - ['total_count'].
