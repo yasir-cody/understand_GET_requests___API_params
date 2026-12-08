@@ -10,7 +10,7 @@ Making a request using the 'requests' library—specifically a GET request—to 
 
 # Version - 2
 Converting a JSON response into a readable Python dictionary,
-and attempting to retrieve a specific value by specifying the key; key = 'current_user_url', value = (https://api.github.com/user)
+and attempting to retrieve a specific value by specifying the key; key = 'current_user_url', value = (.../api.github.com/user)
 
 
 
